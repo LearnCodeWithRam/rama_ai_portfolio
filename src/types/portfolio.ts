@@ -38,6 +38,12 @@ export interface Skills {
   devops_cloud: string[];
   iot_hardware: string[];
   soft_skills: string[];
+  machine_learning_deep_learning?: string[];
+  genai_agentic_ai?: string[];
+  cloud_mlops?: string[];
+  computer_vision_nlp?: string[];
+  programming_databases?: string[];
+  data_analysis_visualization?: string[];
 }
 
 export interface ProjectLink {

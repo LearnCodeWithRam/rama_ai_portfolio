@@ -40,16 +40,22 @@ const normalizeConfig = (config: PortfolioConfig & {
       ) || []
     },
     skills: {
-      programming: rawSkills.programming || rawSkills.programming_databases || [],
+      programming: rawSkills.programming || ["Python"],
       ml_ai: rawSkills.ml_ai || [
         ...(rawSkills.machine_learning_deep_learning || []),
         ...(rawSkills.genai_agentic_ai || [])
       ],
-      web_development: rawSkills.web_development || [],
-      databases: rawSkills.databases || rawSkills.programming_databases || [],
+      web_development: rawSkills.web_development || ["FastAPI", "Flask", "Django", "RESTful APIs"],
+      databases: rawSkills.databases || ["MySQL", "MongoDB", "PostgreSQL", "FAISS Vector DB", "Snowflake"],
       devops_cloud: rawSkills.devops_cloud || rawSkills.cloud_mlops || [],
       iot_hardware: rawSkills.iot_hardware || [],
-      soft_skills: rawSkills.soft_skills || []
+      soft_skills: rawSkills.soft_skills || [],
+      machine_learning_deep_learning: rawSkills.machine_learning_deep_learning || [],
+      genai_agentic_ai: rawSkills.genai_agentic_ai || [],
+      cloud_mlops: rawSkills.cloud_mlops || [],
+      computer_vision_nlp: rawSkills.computer_vision_nlp || [],
+      programming_databases: rawSkills.programming_databases || [],
+      data_analysis_visualization: rawSkills.data_analysis_visualization || []
     },
     internship: config.internship || {
       seeking: Boolean(config.availability),

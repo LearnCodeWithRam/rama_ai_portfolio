@@ -6,7 +6,10 @@
     "title": "AI/ML/Gen-AI Engineer",
     "email": "rmnjsaket4664@gmail.com",
     "phone": "+91-8349819726",
-    "languages": ["Hindi (Mother Tongue)", "English (Fluent)"],
+    "languages": [
+      "Hindi (Mother Tongue)",
+      "English (Fluent)"
+    ],
     "bio": "Hi, I'm Ramanuj — an AI/ML Engineer with 4+ years of experience, including 3+ years focused on Generative AI, Agentic AI, and machine learning model development. I currently work at IIT Mandi iHub & HCI Foundation, building and deploying AI systems for healthcare, travel, and industrial clients, while pursuing an Executive M.Tech in Artificial Intelligence at IIT Jodhpur alongside full-time work. I build AI chatbots, computer vision systems, and automated agent workflows, and deploy models on AWS cloud infrastructure. I enjoy working directly with clients and cross-functional teams, and I'm known for clear technical documentation and mentoring junior team members.",
     "avatar": "/profile.png",
     "fallbackAvatar": "/placeholder.jpg"
@@ -31,8 +34,17 @@
       "type": "Full-time",
       "duration": "August 2023 - Present",
       "location": "Mandi, Himachal Pradesh",
-      "description": "Designed, trained, and deployed production-ready Machine Learning and Generative AI models, covering data preprocessing, model fine-tuning, and performance optimization. Built and integrated intelligent, agent-based AI systems using frameworks such as Semantic Kernel and AutoGen to automate complex workflows. Applied deep learning and computer vision techniques to deliver scalable, real-world AI solutions across healthcare, travel, and industrial domains. Collaborated with cross-functional teams and contributed to technical documentation to support knowledge sharing and reproducibility.",
-      "technologies": ["Python", "TensorFlow", "PyTorch", "Semantic Kernel", "AutoGen", "Computer Vision", "AWS", "RAG"]
+      "description": "Built and deployed production-ready Machine Learning, Generative AI, and Agentic AI systems, leveraging Semantic Kernel, AutoGen, and modern AI frameworks to automate complex workflows and optimize model performance. Delivered scalable AI, deep learning, and computer vision solutions across multiple domains, working closely with stakeholders, mentoring team members, and driving best practices in documentation and knowledge sharing.",
+      "technologies": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Semantic Kernel",
+        "AutoGen",
+        "Computer Vision",
+        "AWS",
+        "RAG"
+      ]
     },
     {
       "company": "HCL Technologies Ltd",
@@ -40,8 +52,16 @@
       "type": "Full-time",
       "duration": "April 2022 - April 2023",
       "location": "Bangalore, Karnataka",
-      "description": "Designed, developed, and maintained Java-based applications and web services using Core Java and the Spring framework. Delivered customized software features aligned with client requirements, strengthening foundational skills in scalable, production-quality software engineering.",
-      "technologies": ["Core Java", "Spring Framework", "Web Services"]
+      "description": "Developed and maintained scalable backend applications using FastAPI, Flask, and Django, delivering reliable, high-performance web services and designing robust RESTful APIs. Built and optimized enterprise data pipelines using Python, SQL Server Integration Services (SSIS), and Snowflake, ensuring high data quality and enabling scalable reporting, analytics, and machine learning solutions.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Flask",
+        "Django",
+        "RESTful APIs",
+        "SQL Server Integration Services (SSIS)",
+        "Snowflake"
+      ]
     },
     {
       "company": "Ansa Deco Glass Pvt Ltd",
@@ -50,17 +70,79 @@
       "duration": "March 2021 - August 2021",
       "location": "Surat, Gujarat",
       "description": "Managed warehouse operations using SAP S/4HANA Cloud. Generated daily inventory reports for senior management decision-making.",
-      "technologies": ["SAP S/4HANA Cloud"]
+      "technologies": [
+        "SAP S/4HANA Cloud"
+      ]
     }
   ],
   "skills": {
-    "programming_databases": ["Python", "MySQL", "MongoDB", "PostgreSQL", "FAISS Vector DB"],
-    "machine_learning_deep_learning": ["Supervised & Unsupervised Learning", "Neural Networks", "Feature Engineering", "Regularization (L1/L2)", "TensorFlow", "PyTorch", "Scikit-learn", "XGBoost"],
-    "genai_agentic_ai": ["LLMs", "Retrieval-Augmented Generation (RAG)", "LangChain", "Semantic Kernel", "AutoGen", "CrewAI", "Prompt Engineering", "LLM Fine-Tuning (LoRA, QLoRA)", "N8N", "Microsoft Agent Framework"],
-    "cloud_mlops": ["AWS SageMaker", "AWS Bedrock", "EC2", "Lightsail", "Lambda", "DynamoDB", "S3", "Rekognition", "Textract", "Cloudflare AI", "RunPod", "Docker", "Kubernetes", "GitHub Actions", "Jenkins", "CI/CD", "MLflow", "Weights & Biases"],
-    "computer_vision_nlp": ["OpenCV", "YOLOv8", "DeepFace", "MediaPipe", "MTCNN", "spaCy"],
-    "data_analysis_visualization": ["Power BI", "NumPy", "Pandas", "Matplotlib"],
-    "soft_skills": ["Cross-functional Collaboration", "Client Communication", "Mentoring", "Technical Documentation", "Team Leadership"]
+    "programming_databases": [
+      "Python",
+      "MySQL",
+      "MongoDB",
+      "PostgreSQL",
+      "FAISS Vector DB"
+    ],
+    "machine_learning_deep_learning": [
+      "Feature Engineering (imputation, outlier handling, binning, normalization)",
+      "Regularization (L1/Lasso, L2/Ridge)",
+      "TensorFlow",
+      "Keras",
+      "Scikit-learn",
+      "LightGBM",
+      "XGBoost",
+      "Explainable AI (LIME, SHAP)",
+      "Edge-Conditioned Graph Attention Networks (EC-GAT)"
+    ],
+    "genai_agentic_ai": [
+      "LLMs",
+      "Fine-tuning (LoRA/QLoRA)",
+      "Retrieval-Augmented Generation (RAG)",
+      "LangChain",
+      "Microsoft Agent Framework (Semantic Kernel, AutoGen)",
+      "Prompt Engineering",
+      "Transfer Learning",
+      "N8N"
+    ],
+    "cloud_mlops": [
+      "AWS SageMaker",
+      "AWS Bedrock",
+      "EC2",
+      "Lightsail",
+      "Lambda",
+      "DynamoDB",
+      "S3",
+      "Rekognition",
+      "Textract",
+      "Snowflake",
+      "MLflow",
+      "Docker",
+      "Kubernetes",
+      "GitHub Actions",
+      "Jenkins",
+      "CI/CD"
+    ],
+    "computer_vision_nlp": [
+      "OpenCV",
+      "YOLOv8",
+      "DeepFace",
+      "MediaPipe",
+      "MTCNN",
+      "spaCy"
+    ],
+    "data_analysis_visualization": [
+      "Power BI",
+      "NumPy",
+      "Pandas",
+      "Matplotlib"
+    ],
+    "soft_skills": [
+      "Cross-functional Collaboration",
+      "Client Communication",
+      "Mentoring",
+      "Technical Documentation",
+      "Team Leadership"
+    ]
   },
   "certifications": [
     {
@@ -108,43 +190,83 @@
     {
       "title": "Child Malnutrition Classification",
       "category": "AI/ML for Public Health",
-      "client": "Women Development and Child Welfare, Andhra Pradesh Government",
+      "client": "Women Development and Child Welfare, Andhra Pradesh Govt.",
       "role": "AI/ML Developer",
-      "description": "Developed AI agents to automate verification and validation of malnutrition data for 1,648 children, eliminating manual errors and reducing validation time by 95%. Built a custom AI-enabled hybrid image annotation tool using 22 landmark points and contour extraction, processing 8,193 child left-arm images and cutting project development time by approximately 80%. Developed an offline, Android-based AI screening tool for Severe Acute Malnutrition (SAM) detection using 2D Geometric Morphometrics, enabling scalable field screening in low-resource environments. Achieved an overall accuracy of 90.68% using Linear Discriminant Analysis (LDA) on an 18-landmark model (removing redundant landmarks to avoid collinearity) after allometric correction, with fOPA aligned to the mean target.",
-      "techStack": ["Geometric Morphometrics", "Linear Discriminant Analysis (LDA)", "tpsDig2", "MorphoJ", "MediaPipe", "Image Segmentation"],
-      "metrics": ["95% reduction in validation time", "90.68% classification accuracy", "8,193 images processed", "~80% reduction in development time"],
+      "description": "Developed AI agents to automate verification and validation of malnutrition data for 1,648 children, eliminating manual errors and reducing validation time by 95%. Built a custom AI-enabled hybrid image annotation tool using 22 landmark points and contour extraction, processing 8,193 child left-arm images and reducing project development time by approximately 80%. Developed an offline Android-based AI screening tool for Severe Acute Malnutrition (SAM) detection using 2D Geometric Morphometrics, enabling scalable field screening in low-resource environments. Achieved 90.7% accuracy, 94% sensitivity, and 0.90 ROC-AUC by enhancing Linear Discriminant Analysis (LDA) with XGBoost on an 18-landmark facial model, removing redundant landmarks to mitigate collinearity, and applying allometric correction with fOPA aligned to the target mean.",
+      "techStack": [
+        "Geometric Morphometrics",
+        "LDA",
+        "XGBoost",
+        "tpsDig2",
+        "MorphoJ",
+        "MediaPipe",
+        "Image Segmentation",
+        "MLflow (MLOps)"
+      ],
+      "metrics": [
+        "95% reduction in validation time",
+        "90.7% accuracy",
+        "94% sensitivity",
+        "0.90 ROC-AUC",
+        "8,193 child left-arm images processed",
+        "~80% reduction in development time"
+      ],
       "featured": true,
       "links": [],
       "images": []
     },
     {
-      "title": "HCIverse - Multimodal No-Code AI Workflow Platform",
+      "title": "HCIverse – Multimodal No-Code AI Workflow Platform",
       "category": "AI Platform / Full-stack Development",
       "role": "AI Engineer",
-      "description": "Built a visual platform to design multimodal AI pipelines by connecting 30+ models across image, video, audio, and text. Developed with React Flow (frontend) and FastAPI (backend), featuring a custom DAG execution engine (Kahn's algorithm), real-time node streaming via WebSockets, secure authentication, and persistent project storage in MongoDB. Integrated Cloudflare Workers AI for asset caching and fallback routing.",
-      "techStack": ["Python", "FastAPI", "React Flow", "Celery", "Redis", "MongoDB", "Cloudflare Workers AI", "WebSockets"],
+      "description": "Built a visual platform for designing multimodal AI pipelines by connecting 30+ models across image, video, audio, and text. Developed the frontend using React Flow and the backend using FastAPI, featuring a custom DAG execution engine based on Kahn’s algorithm, real-time node streaming via WebSockets, secure authentication, and persistent project storage in MongoDB. Integrated Cloudflare Workers AI for asset caching and fallback routing.",
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "React Flow",
+        "Celery",
+        "Redis",
+        "MongoDB",
+        "Cloudflare Workers AI",
+        "WebSockets"
+      ],
       "featured": true,
       "links": [],
       "images": []
     },
     {
-      "title": "AI-Agentic Chatbot - LogisEye",
+      "title": "AI Agentic Chatbot – LogisEye (Dubai)",
       "category": "Agentic AI / Conversational AI",
       "client": "LogisEye, Dubai",
       "role": "AI/ML Developer",
-      "description": "Built a multilingual AI chatbot with a custom UI to handle freight queries, shipment tracking, pricing insights, and more. Integrated voice, WhatsApp, and external APIs.",
-      "techStack": ["ChromaDB", "FireCrawl API", "Semantic Kernel", "RAG", "AWS Bedrock", "Llama 3.1 405B", "Voice Integration", "WhatsApp APIs"],
+      "description": "Built a multilingual AI chatbot with a custom UI to handle freight queries, shipment tracking, pricing insights, and related logistics operations. Integrated voice interaction, WhatsApp, and external APIs.",
+      "techStack": [
+        "ChromaDB",
+        "Firecrawl API",
+        "Semantic Kernel",
+        "RAG",
+        "AWS Bedrock",
+        "Llama 3.1 405B",
+        "Voice Interaction",
+        "WhatsApp API"
+      ],
       "featured": true,
       "links": [],
       "images": []
     },
     {
-      "title": "ML & Computer Vision-based Yarn Inspection",
+      "title": "ML and Computer Vision-Based Yarn Inspection – Shingora Textiles (Ludhiana)",
       "category": "Computer Vision / Industrial AI",
       "client": "Shingora Textiles, Ludhiana",
       "role": "AI/ML Developer",
-      "description": "Developed a data/image collection and image annotation pipeline API for a real-time defect detection system for yarn.",
-      "techStack": ["AWS EC2", "MongoDB", "S3", "FastAPI", "Python", "Image Annotation"],
+      "description": "Developed data and image collection pipelines and an image annotation API for a real-time textile defect detection system.",
+      "techStack": [
+        "AWS EC2",
+        "MongoDB",
+        "Amazon S3",
+        "FastAPI",
+        "Python"
+      ],
       "featured": true,
       "links": [],
       "images": []
@@ -153,29 +275,54 @@
       "title": "AI Travel Trip Planner Assistant",
       "category": "Agentic AI",
       "role": "AI/ML Developer",
-      "description": "Developed an agent-based travel assistant for personalized itineraries using conversational AI and real-time data.",
-      "techStack": ["Python", "Semantic Kernel", "Amadeus API", "AutoGen", "FastAPI", "AWS Bedrock", "FAISS DB", "Conversational AI"],
+      "description": "Developed an agent-based travel assistant to generate personalized itineraries using conversational AI and real-time travel data.",
+      "techStack": [
+        "Python",
+        "Semantic Kernel",
+        "Amadeus API",
+        "AutoGen",
+        "FastAPI",
+        "AWS Bedrock",
+        "FAISS"
+      ],
       "featured": true,
       "links": [],
       "images": []
     },
     {
-      "title": "Poshan App - Anganwadi Services",
+      "title": "Poshan App – Anganwadi Services",
       "category": "Backend Development",
       "role": "Backend Developer",
-      "description": "Developed backend APIs for integration with mobile apps and a web dashboard for nutrition tracking and a face recognition-based attendance system.",
-      "techStack": ["Python (Flask)", "AWS DynamoDB", "AWS Rekognition", "S3", "Lambda", "Mobile App APIs", "Web Dashboard APIs"],
+      "description": "Developed backend APIs integrating mobile applications with a web dashboard for nutrition tracking and a face recognition-based attendance system.",
+      "techStack": [
+        "Python",
+        "Flask",
+        "Amazon DynamoDB",
+        "Amazon Rekognition",
+        "Amazon S3",
+        "AWS Lambda"
+      ],
       "featured": true,
       "links": [],
       "images": []
     },
     {
-      "title": "Face Recognition for Furhat Social Robot",
+      "title": "Face Recognition for Furhat Social Robot – Event Check-ins",
       "category": "Computer Vision",
       "role": "AI/ML Developer",
-      "description": "Developed a real-time face recognition system for guest authentication at events, achieving 96.8% accuracy. Enhanced recognition performance by integrating XGBoost with LBPH (+22% accuracy improvement), later extending to deep learning frameworks (MTCNN, DeepFace, MediaPipe) for robust deployment on the Furhat Social Robot.",
-      "techStack": ["MTCNN", "DeepFace", "MediaPipe", "OpenCV", "Python", "XGBoost", "LBPH", "Furhat Social Robot"],
-      "metrics": ["96.8% recognition accuracy", "+22% accuracy improvement via XGBoost + LBPH"],
+      "description": "Developed a real-time face recognition system for guest authentication at events. Enhanced recognition performance by integrating deep learning frameworks and computer vision tools, including MTCNN, DeepFace, MediaPipe, and OpenCV, for robust deployment on the Furhat Social Robot.",
+      "techStack": [
+        "MTCNN",
+        "DeepFace",
+        "MediaPipe",
+        "OpenCV",
+        "Python",
+        "Furhat Social Robot"
+      ],
+      "metrics": [
+        "Real-time guest authentication",
+        "Robust deployment on Furhat Social Robot"
+      ],
       "featured": true,
       "links": [],
       "images": []
@@ -193,7 +340,13 @@
   },
   "availability": {
     "status": "Open to new opportunities",
-    "focusAreas": ["Generative AI", "Agentic AI Systems", "Machine Learning", "Computer Vision", "MLOps"],
+    "focusAreas": [
+      "Generative AI",
+      "Agentic AI Systems",
+      "Machine Learning",
+      "Computer Vision",
+      "MLOps"
+    ],
     "workStyle": "Experienced in cross-functional collaboration, client communication, mentoring, and delivering production-grade AI solutions."
   },
   "resume": {
@@ -210,7 +363,13 @@
     "language": "english",
     "responseStyle": "concise and informative",
     "useEmojis": false,
-    "topics": ["projects", "skills", "experience", "certifications", "contact"]
+    "topics": [
+      "projects",
+      "skills",
+      "experience",
+      "certifications",
+      "contact"
+    ]
   },
   "presetQuestions": {
     "me": [

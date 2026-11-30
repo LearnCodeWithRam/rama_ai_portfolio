@@ -152,10 +152,10 @@ const AvailabilityCard = ({ data }: AvailabilityCardProps) => {
                   <li key={index}>{skill}</li>
                 )) || (
                   <>
-                    <li>Python, MySQL, MongoDB, PostgreSQL, FAISS</li>
-                    <li>TensorFlow, PyTorch, Scikit-learn, XGBoost</li>
-                    <li>LLMs, RAG, LangChain, Semantic Kernel</li>
-                    <li>AutoGen, CrewAI, LoRA/QLoRA fine-tuning</li>
+                    <li>Python, MySQL, MongoDB, PostgreSQL, FAISS Vector DB</li>
+                    <li>TensorFlow, Keras, Scikit-learn, LightGBM, XGBoost</li>
+                    <li>LLMs, RAG, LangChain, Semantic Kernel, AutoGen, N8N</li>
+                    <li>Feature Engineering, LoRA/QLoRA, EC-GAT</li>
                   </>
                 )}
               </ul>
@@ -164,9 +164,9 @@ const AvailabilityCard = ({ data }: AvailabilityCardProps) => {
                   <li key={index}>{skill}</li>
                 )) || (
                   <>
-                    <li>AWS SageMaker, Bedrock, EC2, Lambda, S3</li>
-                    <li>Docker, Kubernetes, GitHub Actions, Jenkins</li>
-                    <li>OpenCV, YOLOv8, DeepFace, MediaPipe</li>
+                    <li>AWS SageMaker, Bedrock, EC2, Lambda, S3, Snowflake</li>
+                    <li>MLflow, Docker, Kubernetes, GitHub Actions, CI/CD</li>
+                    <li>OpenCV, YOLOv8, DeepFace, MediaPipe, MTCNN, spaCy</li>
                     <li>Power BI, NumPy, Pandas, Matplotlib</li>
                   </>
                 )}
@@ -191,7 +191,7 @@ const AvailabilityCard = ({ data }: AvailabilityCardProps) => {
         </p>
         <p className="text-foreground text-sm">
           {data?.experience.projectExperience || "4+ years of experience building production Machine Learning, Generative AI, agentic, and computer vision systems."} <br />
-          {data?.achievements[0] || "Delivered AI solutions across healthcare, travel, and industrial domains, including a 90.68% malnutrition screening model and 95% faster data validation."} <br />
+          {data?.achievements[0] || "Delivered AI solutions across healthcare, travel, and industrial domains, including a 90.7% malnutrition screening model and 95% faster data validation."} <br />
           {data?.experience.freelanceWork || "Experienced in client communication, cross-functional collaboration, technical documentation, and mentoring junior team members."}
         </p>
       </div>

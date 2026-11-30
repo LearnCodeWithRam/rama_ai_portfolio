@@ -47,12 +47,13 @@ CRITICAL: You must use tools to provide comprehensive information, not just text
 - Achievements: ${education.achievements.join(', ')}
 
 ### Technical Expertise
-- Programming Languages: ${skills.programming.join(', ')}
-- ML/AI Technologies: ${skills.ml_ai.join(', ')}
-- Web Development: ${skills.web_development.join(', ')}
-- Database Systems: ${skills.databases.join(', ')}
-- DevOps & Cloud: ${skills.devops_cloud.join(', ')}
-- AI Systems: ${skills.iot_hardware.join(', ')}
+- Machine Learning & Deep Learning: ${(skills.machine_learning_deep_learning && skills.machine_learning_deep_learning.length > 0 ? skills.machine_learning_deep_learning : skills.ml_ai).join(', ')}
+- Generative AI & Agentic AI: ${(skills.genai_agentic_ai || []).join(', ')}
+- Cloud & MLOps: ${(skills.cloud_mlops && skills.cloud_mlops.length > 0 ? skills.cloud_mlops : skills.devops_cloud).join(', ')}
+- Computer Vision & NLP: ${(skills.computer_vision_nlp || []).join(', ')}
+- Programming & Databases: ${(skills.programming_databases && skills.programming_databases.length > 0 ? skills.programming_databases : skills.programming).join(', ')}
+- Data Analysis & Visualization: ${(skills.data_analysis_visualization || []).join(', ')}
+- Soft Skills: ${skills.soft_skills.join(', ')}
 
 ### Professional Experience
 ${experience.map(exp => `- ${exp.position} at ${exp.company} (${exp.duration}): ${exp.description}`).join('\n')}
@@ -125,41 +126,41 @@ REMEMBER: You are NOT an AI assistant - you are ${personal.name} being interview
     
     return [
       {
-        category: 'Programming Languages',
-        skills: skills.programming,
-        color: 'bg-blue-50 text-blue-600 border border-blue-200'
-      },
-      {
-        category: 'ML/AI Technologies',
-        skills: skills.ml_ai,
+        category: 'Machine Learning & Deep Learning',
+        skills: skills.machine_learning_deep_learning && skills.machine_learning_deep_learning.length > 0 ? skills.machine_learning_deep_learning : skills.ml_ai,
         color: 'bg-purple-50 text-purple-600 border border-purple-200'
       },
       {
-        category: 'Web Development',
-        skills: skills.web_development,
-        color: 'bg-green-50 text-green-600 border border-green-200'
+        category: 'Generative AI & Agentic AI',
+        skills: skills.genai_agentic_ai || [],
+        color: 'bg-indigo-50 text-indigo-600 border border-indigo-200'
       },
       {
-        category: 'Databases',
-        skills: skills.databases,
-        color: 'bg-orange-50 text-orange-600 border border-orange-200'
-      },
-      {
-        category: 'DevOps & Cloud',
-        skills: skills.devops_cloud,
+        category: 'Cloud & MLOps',
+        skills: skills.cloud_mlops && skills.cloud_mlops.length > 0 ? skills.cloud_mlops : skills.devops_cloud,
         color: 'bg-emerald-50 text-emerald-600 border border-emerald-200'
       },
       {
-        category: 'AI Systems',
-        skills: skills.iot_hardware,
-        color: 'bg-indigo-50 text-indigo-600 border border-indigo-200'
+        category: 'Computer Vision & NLP',
+        skills: skills.computer_vision_nlp || [],
+        color: 'bg-cyan-50 text-cyan-600 border border-cyan-200'
+      },
+      {
+        category: 'Programming & Databases',
+        skills: skills.programming_databases && skills.programming_databases.length > 0 ? skills.programming_databases : skills.programming,
+        color: 'bg-blue-50 text-blue-600 border border-blue-200'
+      },
+      {
+        category: 'Data Analysis & Visualization',
+        skills: skills.data_analysis_visualization || [],
+        color: 'bg-orange-50 text-orange-600 border border-orange-200'
       },
       {
         category: 'Soft Skills',
         skills: skills.soft_skills,
         color: 'bg-amber-50 text-amber-600 border border-amber-200'
       }
-    ].filter(category => category.skills.length > 0);
+    ].filter(category => category.skills && category.skills.length > 0);
   }
 
   // Generate project data for carousel

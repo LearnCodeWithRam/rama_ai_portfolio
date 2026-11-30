@@ -3,7 +3,7 @@
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { motion } from 'framer-motion';
-import { Code, Cpu, Users, Database, Cloud, Microchip, Brain } from 'lucide-react';
+import { Code, Cpu, Users, Database, Cloud, Microchip, Brain, Sparkles, Eye, BarChart3 } from 'lucide-react';
 import { getConfig } from '@/lib/config-loader';
 
 const Skills = () => {
@@ -13,40 +13,40 @@ const Skills = () => {
   // Transform skills data with icons
   const skillsData = [
     {
-      category: 'Programming Languages',
-      icon: <Code className="h-5 w-5" />,
-      skills: config.skills.programming,
-      color: 'bg-blue-50 text-blue-600 border border-blue-200',
-    },
-    {
-      category: 'ML/AI Technologies',
+      category: 'Machine Learning & Deep Learning',
       icon: <Brain className="h-5 w-5" />,
-      skills: config.skills.ml_ai,
+      skills: config.skills.machine_learning_deep_learning && config.skills.machine_learning_deep_learning.length > 0 ? config.skills.machine_learning_deep_learning : config.skills.ml_ai,
       color: 'bg-purple-50 text-purple-600 border border-purple-200',
     },
     {
-      category: 'Web Development',
-      icon: <Cpu className="h-5 w-5" />,
-      skills: config.skills.web_development,
-      color: 'bg-green-50 text-green-600 border border-green-200',
+      category: 'Generative AI & Agentic AI',
+      icon: <Sparkles className="h-5 w-5" />,
+      skills: config.skills.genai_agentic_ai || [],
+      color: 'bg-indigo-50 text-indigo-600 border border-indigo-200',
     },
     {
-      category: 'Databases',
-      icon: <Database className="h-5 w-5" />,
-      skills: config.skills.databases,
-      color: 'bg-orange-50 text-orange-600 border border-orange-200',
-    },
-    {
-      category: 'DevOps & Cloud',
+      category: 'Cloud & MLOps',
       icon: <Cloud className="h-5 w-5" />,
-      skills: config.skills.devops_cloud,
+      skills: config.skills.cloud_mlops && config.skills.cloud_mlops.length > 0 ? config.skills.cloud_mlops : config.skills.devops_cloud,
       color: 'bg-emerald-50 text-emerald-600 border border-emerald-200',
     },
     {
-      category: 'AI Systems',
-      icon: <Microchip className="h-5 w-5" />,
-      skills: config.skills.iot_hardware,
-      color: 'bg-indigo-50 text-indigo-600 border border-indigo-200',
+      category: 'Computer Vision & NLP',
+      icon: <Eye className="h-5 w-5" />,
+      skills: config.skills.computer_vision_nlp || [],
+      color: 'bg-cyan-50 text-cyan-600 border border-cyan-200',
+    },
+    {
+      category: 'Programming & Databases',
+      icon: <Code className="h-5 w-5" />,
+      skills: config.skills.programming_databases && config.skills.programming_databases.length > 0 ? config.skills.programming_databases : config.skills.programming,
+      color: 'bg-blue-50 text-blue-600 border border-blue-200',
+    },
+    {
+      category: 'Data Analysis & Visualization',
+      icon: <BarChart3 className="h-5 w-5" />,
+      skills: config.skills.data_analysis_visualization || [],
+      color: 'bg-orange-50 text-orange-600 border border-orange-200',
     },
     {
       category: 'Soft Skills',

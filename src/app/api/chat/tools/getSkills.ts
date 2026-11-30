@@ -11,6 +11,13 @@ export const getSkills = tool({
     
     return {
       technicalSkills: {
+        machineLearningDeepLearning: config.skills.machine_learning_deep_learning && config.skills.machine_learning_deep_learning.length > 0 ? config.skills.machine_learning_deep_learning : config.skills.ml_ai,
+        generativeAIAgenticAI: config.skills.genai_agentic_ai || [],
+        cloudMLOps: config.skills.cloud_mlops && config.skills.cloud_mlops.length > 0 ? config.skills.cloud_mlops : config.skills.devops_cloud,
+        computerVisionNLP: config.skills.computer_vision_nlp || [],
+        programmingDatabases: config.skills.programming_databases && config.skills.programming_databases.length > 0 ? config.skills.programming_databases : config.skills.programming,
+        dataAnalysisVisualization: config.skills.data_analysis_visualization || [],
+        softSkills: config.skills.soft_skills,
         programming: config.skills.programming,
         machineLearning: config.skills.ml_ai,
         webDevelopment: config.skills.web_development,
